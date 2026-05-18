@@ -1,0 +1,8 @@
+services:
+  fractal-app:
+    build:
+      context: ./fractal-app
+      dockerfile: Dockerfile
+    ports:
+      - "8004:80"
+    restart: unless-stopped
