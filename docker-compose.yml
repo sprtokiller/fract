@@ -4,5 +4,5 @@ services:
       context: ./fractal-app
       dockerfile: Dockerfile
     ports:
-      - "8004:80"
+      - "127.0.0.1:8005:80"
     restart: unless-stopped
