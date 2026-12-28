@@ -1,9 +1,12 @@
+# Produkce: /opt/apps/fractals na vps-01, nasazuje .github/workflows/deploy.yml
+# (obraz z GHCR, `deploy fractals`). Název projektu se nemění.
+name: fractals
+
 services:
   fractal-app:
-    build:
-      context: ./fractal-app
-      dockerfile: Dockerfile
+    image: ghcr.io/sprtokiller/fract:latest
     restart: unless-stopped
+    mem_limit: 128m
     networks:
       - default
       - proxy
