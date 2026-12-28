@@ -2,7 +2,7 @@ name: Deploy
 
 on:
   push:
-    branches: [master, ci/ghcr-deploy]   # ci/ghcr-deploy jen dočasně pro ověření, před sloučením odebrat
+    branches: [master]
   workflow_dispatch:
 
 env:
